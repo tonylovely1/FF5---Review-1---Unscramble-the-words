@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://1pbb23oo5tzbjuavzjiik8zhceh5s3juugdrhrve18hjz5d3tn-h822042238.scf.usercontent.goog/66dbd088-8bb3-4093-bf4a-b45a0406f276 -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjgyYmFmNDIwZTY0YmFhOTkyN2M0YTgwNDQ3MTQzMmFiMTc2OGMxMDkiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMzM0NjgyMDU3NTM5NjI0MDA0NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiIxZjMwYmJlYjdkOWQtdW5zY3JhbWJsZV93b3JkX2dhbWUuaHRtbC00NjYifSwiZXhwIjoxNzYxODEwNDM2LCJpYXQiOjE3NjE4MDY4MzYsImFsZyI6IlJTMjU2In0.kWqwniZhxfWA2tRC01IpycXTtTBrmIFsoYA1dzCbfF71J-kzYiTYilmqnOPsnIyU7m8xbboACM7UUDK2MY3yzn0twU4ZZJKksStD_qmY1WjJLQl2qrp8xHgbNnp3xvQXn0zlYqEsFHwz2K8J4u8eB37f7_nIgmWzD9zG-9knU5FFpp88erFIZjByBTx7tyrcabKCl6GEUY2T4-AFQHyVNkIXlcQExX0eceiSHAKbuIOIcatpHCFflbXvjhj_ACF65OhCLxzmT20D2Z1q058Ozvj0UEiZ_czQSJvJZgFX6CTxx5YVM5OoqQ4uNUdTtwzafX6uuwdPs_qMd83B2qvlAA","1f30bbeb7d9d-unscramble_word_game.html-466")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-3.0-generate-002","imageEditModelName":"gemini-2.5-flash-image-preview","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review FAF 5 (Units 1-3): Vocabulary Scramble</title>
+    <!-- Tải Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <!-- Thiết lập cấu hình Tailwind và Font Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Màu nền nhẹ nhàng */
+        }
+        .letter-tile {
+            cursor: grab;
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+        .letter-tile:active {
+            cursor: grabbing;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: scale(1.05);
+        }
+        .drop-zone {
+            transition: background-color 0.15s, border-color 0.15s;
+        }
+        .drop-zone.drag-over {
+            background-color: #d1fae5; /* Màu xanh nhạt khi kéo vào */
+            border-color: #10b981;
+        }
+        /* Style cho nút bị disabled */
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+            transform: none !important;
+            box-shadow: none;
+        }
+        .correct {
+            background-color: #d1fae5 !important; /* Xanh lá */
+            border-color: #059669 !important;
+        }
+        .incorrect {
+            background-color: #fee2e2 !important; /* Đỏ nhạt */
+            border-color: #ef4444 !important;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.top-4{top:1rem}.z-10{z-index:10}.z-50{z-index:50}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.flex{display:flex}.hidden{display:none}.h-8{height:2rem}.h-12{height:3rem}.h-16{height:4rem}.min-h-\[60px\]{min-height:60px}.min-h-\[64px\]{min-height:64px}.min-h-screen{min-height:100vh}.w-full{width:100%}.w-12{width:3rem}.w-16{width:4rem}.max-w-4xl{max-width:56rem}.max-w-md{max-width:28rem}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.select-none{-webkit-user-select:none;user-select:none}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border-2{border-width:2px}.border-dashed{border-style:dashed}.border-gray-400{--tw-border-opacity:1;border-color:rgb(156 163 175 / var(--tw-border-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-opacity-75{--tw-bg-opacity:0.75}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-2xl{font-size:1.5rem;line-height:2rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-purple-700:hover{--tw-bg-opacity:1;background-color:rgb(126 34 206 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-600:hover{--tw-bg-opacity:1;background-color:rgb(202 138 4 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-400:hover{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:mb-0{margin-bottom:0px}.sm\:flex-row{flex-direction:row}.sm\:gap-3{gap:0.75rem}.sm\:gap-4{gap:1rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}}@media (min-width: 768px){.md\:p-8{padding:2rem}}</style></head>
+<body class="min-h-screen flex flex-col items-center p-4">
+
+    <!-- Tiêu đề và Đồng hồ bấm giờ -->
+    <header class="w-full max-w-4xl mb-6 bg-white shadow-lg rounded-xl p-4 flex flex-col sm:flex-row justify-between items-center sticky top-4 z-10">
+        <h1 class="text-xl sm:text-2xl font-extrabold text-indigo-700 mb-2 sm:mb-0">
+            Review FAF 5: Vocabulary Scramble
+        </h1>
+        <div id="timer" class="text-3xl font-mono font-bold text-gray-800 bg-gray-100 px-4 py-2 rounded-lg shadow-inner">00:33</div>
+    </header>
+
+    <!-- Khu vực Trò chơi Chính -->
+    <main class="w-full max-w-4xl bg-white p-6 md:p-8 rounded-xl shadow-2xl">
+        <div id="game-info" class="text-center mb-6">
+            <div id="progress" class="text-lg font-semibold text-gray-500">Từ 1/10</div>
+            <div id="current-icon" class="text-4xl mt-2 mb-4">📚</div>
+            <div id="status-message" class="h-8 text-xl font-bold mt-2"></div>
+        </div>
+
+        <!-- Các ô thả (Drop Zones) -->
+        <div id="drop-zones-container" class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-8 min-h-[64px]"><div id="slot-0" data-index="0" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-1" data-index="1" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-2" data-index="2" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-3" data-index="3" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-4" data-index="4" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-5" data-index="5" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-6" data-index="6" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div><div id="slot-7" data-index="7" class="drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none" draggable="false"></div></div>
+
+        <!-- Ngân hàng Chữ cái (Letter Bank) -->
+        <div class="text-center mb-6">
+            <h3 class="text-lg font-semibold text-gray-600 mb-3">Ngân hàng Chữ cái (Kéo và Thả)</h3>
+            <div id="letter-bank" class="flex flex-wrap justify-center gap-2 sm:gap-3 bg-indigo-50 p-4 rounded-lg shadow-inner min-h-[60px]"><div id="bank-0" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">K</div><div id="bank-1" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">O</div><div id="bank-2" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">O</div><div id="bank-3" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">R</div><div id="bank-4" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">E</div><div id="bank-5" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">W</div><div id="bank-6" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">M</div><div id="bank-7" class="letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none" draggable="true">H</div></div>
+        </div>
+
+        <!-- Khu vực Kiểm tra và Kết thúc -->
+        <div id="action-area" class="flex justify-center mt-6 space-x-4 flex-wrap gap-3">
+            <button id="speak-button" class="px-6 py-3 bg-purple-600 text-white font-bold text-lg rounded-lg shadow-md hover:bg-purple-700 transition duration-150 transform hover:scale-105">
+                🔊 Nghe Từ
+            </button>
+            <button id="reset-button" class="px-6 py-3 bg-yellow-500 text-gray-800 font-bold text-lg rounded-lg shadow-md hover:bg-yellow-600 transition duration-150 transform hover:scale-105">
+                🔄 Thử Lại
+            </button>
+            <button id="check-button" class="px-8 py-3 text-white font-bold text-lg rounded-lg shadow-md transition duration-150 bg-gray-400 hover:bg-gray-400" disabled="">
+                ✅ Check Word
+            </button>
+        </div>
+
+        <!-- Modal Kết quả -->
+        <div id="result-modal" class="hidden fixed inset-0 bg-gray-900 bg-opacity-75 flex items-center justify-center p-4 z-50">
+            <div class="bg-white p-8 rounded-xl shadow-2xl max-w-md w-full text-center">
+                <div id="modal-icon" class="text-6xl mb-4"></div>
+                <h2 id="modal-title" class="text-3xl font-bold text-gray-800 mb-4"></h2>
+                <p id="modal-message" class="text-lg text-gray-600 mb-6"></p>
+                <button id="modal-close-button" class="px-6 py-2 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition">
+                    Tiếp tục
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Các biến toàn cục và Cấu hình
+        const VOCABULARY_LIST = [
+            // Unit 1: Daily Routines [1]
+            { id: 1, word: "HOMEWORK", icon: "📚" },
+            { id: 2, word: "SHOWER", icon: "🚿" },
+            { id: 3, word: "BUS", icon: "🚌" },
+            // Unit 2: Places and Entertainment [1, 7]
+            { id: 4, word: "MARKET", icon: "🍎" },
+            { id: 5, word: "PLAYGROUND", icon: "🛝" },
+            { id: 6, word: "CONCERT", icon: "🎤" },
+            { id: 7, word: "ACTOR", icon: "🎭" },
+            // Unit 3: Food and Drinks [7]
+            { id: 8, word: "GARLIC", icon: "🧄" },
+            { id: 9, word: "CUCUMBER", icon: "🥒" },
+            { id: 10, word: "LEMONADE", icon: "🍋" }
+        ];
+
+        let currentWordIndex = 0;
+        let timerInterval;
+        let startTime;
+        let gameRunning = false;
+        let currentGuess = []; // Mảng chứa các chữ cái hiện tại trong drop zones
+        let draggedData = null; // Dữ liệu của ô chữ cái đang được kéo
+
+        const $ = selector => document.querySelector(selector);
+        const $$ = selector => document.querySelectorAll(selector);
+
+        // --- UTILITY FUNCTIONS ---
+
+        // Xáo trộn mảng (Fisher-Yates)
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+
+        // Định dạng thời gian
+        function formatTime(seconds) {
+            const minutes = Math.floor(seconds / 60);
+            const secs = seconds % 60;
+            return `${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+        
+        // OFFLINE TTS LOGIC (Web Speech API)
+        let speechSynth = window.speechSynthesis;
+        let englishVoice = null;
+
+        function getEnglishVoice() {
+            if (englishVoice) return englishVoice;
+            const voices = speechSynth.getVoices();
+            // Cố gắng tìm giọng US English
+            englishVoice = voices.find(voice => voice.lang === 'en-US') ||
+                           voices.find(voice => voice.lang.startsWith('en')) ||
+                           voices[0]; // Giọng mặc định
+            return englishVoice;
+        }
+        if (speechSynth.onvoiceschanged !== undefined) {
+            speechSynth.onvoiceschanged = getEnglishVoice;
+        }
+
+        /** Đọc từ hiện tại bằng TTS (Offline) */
+        function speakCurrentWord() {
+            if (!speechSynth || speechSynth.speaking) return;
+
+            const currentWord = VOCABULARY_LIST[currentWordIndex].word;
+
+            const speakButton = $('#speak-button');
+            speakButton.disabled = true;
+            speakButton.textContent = '🔊 Đang nói...';
+
+            const utterance = new SpeechSynthesisUtterance(currentWord);
+            utterance.lang = 'en-US';
+            utterance.voice = getEnglishVoice();
+            utterance.rate = 0.9; // Tốc độ vừa phải
+
+            utterance.onend = () => {
+                speakButton.textContent = '🔊 Nghe Từ';
+                speakButton.disabled = false;
+            };
+            utterance.onerror = () => {
+                speakButton.textContent = '🔊 Nghe Từ';
+                speakButton.disabled = false;
+            };
+
+            speechSynth.speak(utterance);
+        }
+
+        // ----------------------------------------------------
+        // Logic Đồng hồ bấm giờ
+        // ----------------------------------------------------
+
+        function startTimer() {
+            if (gameRunning) return;
+            gameRunning = true;
+            startTime = Date.now();
+
+            timerInterval = setInterval(() => {
+                const elapsedSeconds = Math.floor((Date.now() - startTime) / 1000);
+                $('#timer').textContent = formatTime(elapsedSeconds);
+            }, 1000);
+        }
+
+        function stopTimer() {
+            clearInterval(timerInterval);
+            gameRunning = false;
+        }
+
+        // ----------------------------------------------------
+        // Logic Kéo và Thả (Drag and Drop) - ĐÃ FIX
+        // ----------------------------------------------------
+
+        // Sự kiện Bắt đầu kéo
+        function handleDragStart(e) {
+            const sourceElement = e.target;
+            
+            // Chỉ kéo chữ cái (có class letter-tile)
+            if (!sourceElement.classList.contains('letter-tile')) {
+                e.preventDefault();
+                return;
+            }
+
+            const letter = sourceElement.textContent.trim();
+            const sourceId = sourceElement.id;
+            
+            draggedData = {
+                letter: letter,
+                sourceId: sourceId, // 'bank-X' hoặc 'slot-X'
+                sourceElement: sourceElement,
+            };
+
+            e.dataTransfer.effectAllowed = 'move';
+            e.dataTransfer.setData('text/plain', letter);
+
+            // Thêm class mờ cho chữ cái đang kéo
+            setTimeout(() => sourceElement.classList.add('opacity-40'), 0);
+        }
+
+        // Sự kiện Kết thúc kéo (để xóa hiệu ứng mờ)
+        function handleDragEnd(e) {
+            if (e.target) {
+                e.target.classList.remove('opacity-40');
+            }
+            draggedData = null;
+        }
+
+        // Sự kiện Kéo trên ô thả (Để cho phép thả)
+        function handleDragOver(e) {
+            e.preventDefault();
+            e.dataTransfer.dropEffect = 'move';
+            
+            const dropTarget = e.target.closest('.drop-zone') || e.target.closest('#letter-bank');
+            $$('.drop-zone').forEach(el => el.classList.remove('drag-over'));
+            
+            if (dropTarget && dropTarget.classList.contains('drop-zone')) {
+                dropTarget.classList.add('drag-over');
+            }
+        }
+
+        // Sự kiện Thả (Logic chính đã được sửa)
+        function handleDrop(e) {
+            e.preventDefault();
+            
+            // Xóa hiệu ứng drag-over
+            $$('.drop-zone').forEach(el => el.classList.remove('drag-over'));
+            
+            const dropTarget = e.target.closest('.drop-zone') || e.target.closest('#letter-bank');
+            if (!dropTarget || !draggedData) return;
+
+            const droppedLetter = draggedData.letter;
+            const sourceElement = draggedData.sourceElement;
+            const sourceId = draggedData.sourceId;
+            
+            if (sourceElement) {
+                sourceElement.classList.remove('opacity-40');
+            }
+            
+            // 1. Kéo từ Slot vào Bank (Chuyển về Ngân hàng)
+            if (dropTarget.id === 'letter-bank' && sourceId.startsWith('slot-')) {
+                
+                // 1a. Dọn dẹp Slot nguồn
+                const sourceIndex = parseInt(sourceId.split('-')[1]);
+                currentGuess[sourceIndex] = null;
+                
+                sourceElement.textContent = '';
+                sourceElement.draggable = false;
+                sourceElement.classList.remove('letter-tile', 'bg-white', 'shadow-md');
+                sourceElement.classList.add('bg-gray-200');
+
+                // 1b. Tạo viên gạch mới trong Bank
+                const newTile = document.createElement('div');
+                newTile.id = `bank-${Date.now()}-${Math.random()}`; // ID ngẫu nhiên
+                newTile.className = 'letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none';
+                newTile.textContent = droppedLetter;
+                newTile.draggable = true;
+                dropTarget.appendChild(newTile);
+                
+                // Gắn lại listener cho tile mới
+                newTile.addEventListener('dragstart', handleDragStart);
+                newTile.addEventListener('dragend', handleDragEnd);
+
+            } 
+            
+            // 2. Kéo vào Drop Zone
+            else if (dropTarget.classList.contains('drop-zone')) {
+                
+                const targetIndex = parseInt(dropTarget.dataset.index);
+                const currentTargetLetter = dropTarget.textContent.trim();
+                
+                // 2a. Xử lý nguồn (Bank hoặc Slot)
+                if (sourceId.startsWith('bank-')) {
+                    // Nguồn là Bank: Xóa tile khỏi Bank
+                    sourceElement.remove();
+                } else if (sourceId.startsWith('slot-')) {
+                    // Nguồn là Slot: Dọn dẹp slot nguồn hoặc chuẩn bị cho Swap
+                    const sourceIndex = parseInt(sourceId.split('-')[1]);
+                    
+                    if (currentTargetLetter) {
+                        // SWAP: Slot đích đã có chữ cái -> Hoán đổi
+                        
+                        // Cập nhật mảng guess
+                        currentGuess[sourceIndex] = currentTargetLetter;
+                        
+                        // Cập nhật DOM nguồn
+                        sourceElement.textContent = currentTargetLetter;
+                        sourceElement.draggable = true;
+                        
+                    } else {
+                        // MOVE: Slot đích trống -> Dọn dẹp Slot nguồn
+                        
+                        // Cập nhật mảng guess
+                        currentGuess[sourceIndex] = null;
+                        
+                        // Cập nhật DOM nguồn
+                        sourceElement.textContent = '';
+                        sourceElement.draggable = false;
+                        sourceElement.classList.remove('letter-tile', 'bg-white', 'shadow-md');
+                        sourceElement.classList.add('bg-gray-200');
+                    }
+                }
+                
+                // 2b. Xử lý đích (Drop Zone)
+                currentGuess[targetIndex] = droppedLetter;
+                
+                dropTarget.textContent = droppedLetter;
+                dropTarget.draggable = true;
+                dropTarget.classList.remove('bg-gray-200');
+                dropTarget.classList.add('letter-tile', 'bg-white', 'shadow-md');
+            }
+
+            updateCheckButtonStatus();
+            draggedData = null; 
+            attachDragListeners();
+        }
+        
+        // Gắn tất cả sự kiện kéo và thả
+        function attachDragListeners() {
+            // Ngân hàng chữ cái
+            $$('#letter-bank .letter-tile').forEach(tile => {
+                tile.removeEventListener('dragstart', handleDragStart);
+                tile.addEventListener('dragstart', handleDragStart);
+                tile.removeEventListener('dragend', handleDragEnd);
+                tile.addEventListener('dragend', handleDragEnd);
+            });
+
+            // Các ô thả
+            $$('.drop-zone').forEach(slot => {
+                slot.removeEventListener('dragstart', handleDragStart);
+                slot.addEventListener('dragstart', handleDragStart);
+                slot.removeEventListener('dragend', handleDragEnd);
+                slot.addEventListener('dragend', handleDragEnd);
+                
+                slot.removeEventListener('dragover', handleDragOver);
+                slot.addEventListener('dragover', handleDragOver);
+                slot.removeEventListener('dragleave', handleDragOver); // dùng dragover để xóa hiệu ứng
+                slot.removeEventListener('drop', handleDrop);
+                slot.addEventListener('drop', handleDrop);
+            });
+        }
+
+
+        // ----------------------------------------------------
+        // Logic Game
+        // ----------------------------------------------------
+
+        // Khởi tạo Game
+        function initGame() {
+            startTimer();
+            loadWord(currentWordIndex);
+            
+            $('#check-button').addEventListener('click', checkWord);
+            $('#reset-button').addEventListener('click', resetCurrentWord);
+            $('#speak-button').addEventListener('click', speakCurrentWord);
+            $('#modal-close-button').addEventListener('click', handleModalClose);
+        }
+
+        /** Đặt lại từ hiện tại: Xóa slots và tạo lại ngân hàng chữ cái */
+        function resetCurrentWord() {
+            const currentWord = VOCABULARY_LIST[currentWordIndex].word;
+            const letters = currentWord.split('');
+
+            // 1. Xóa nội dung slots
+            $$('.drop-zone').forEach(zone => {
+                zone.textContent = '';
+                zone.draggable = false;
+                zone.classList.remove('letter-tile', 'bg-white', 'shadow-md', 'correct', 'incorrect');
+                zone.classList.add('bg-gray-200');
+            });
+            currentGuess = Array(currentWord.length).fill(null);
+
+            // 2. Tái tạo ngân hàng chữ cái đã xáo trộn
+            const shuffledLetters = shuffleArray([...letters]);
+
+            const letterBankContainer = $('#letter-bank');
+            letterBankContainer.innerHTML = '';
+
+            shuffledLetters.forEach((letter, i) => {
+                const tile = document.createElement('div');
+                tile.id = `bank-${i}`;
+                tile.className = 'letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none';
+                tile.textContent = letter;
+                tile.draggable = true;
+                letterBankContainer.appendChild(tile);
+            });
+            
+            // Gắn lại sự kiện kéo thả
+            attachDragListeners();
+            updateCheckButtonStatus();
+            $('#status-message').textContent = '🔄 Đã thử lại. Sắp xếp các chữ cái.';
+            $('#status-message').className = 'h-8 text-xl font-bold mt-2 text-gray-600';
+        }
+
+
+        // Tải từ vựng hiện tại
+        function loadWord(index) {
+            if (index >= VOCABULARY_LIST.length) {
+                finishGame();
+                return;
+            }
+            
+            // Đảm bảo không còn hiệu ứng cũ
+            if (speechSynth.speaking) {
+                speechSynth.cancel();
+            }
+
+            const currentWord = VOCABULARY_LIST[index].word;
+            const icon = VOCABULARY_LIST[index].icon;
+            
+            // Reset trạng thái
+            currentGuess = Array(currentWord.length).fill(null);
+            $('#status-message').textContent = '';
+            updateCheckButtonStatus();
+            
+            // Cập nhật thông tin
+            $('#progress').textContent = `Từ ${index + 1}/${VOCABULARY_LIST.length}`;
+            $('#current-icon').textContent = icon;
+
+            // Xây dựng Ngân hàng Chữ cái
+            const letters = currentWord.split('');
+            const shuffledLetters = shuffleArray([...letters]); // Sao chép và xáo trộn
+
+            const letterBankContainer = $('#letter-bank');
+            letterBankContainer.innerHTML = ''; // Xóa chữ cái cũ
+
+            shuffledLetters.forEach((letter, i) => {
+                const tile = document.createElement('div');
+                tile.id = `bank-${i}`;
+                tile.className = 'letter-tile bg-yellow-400 text-gray-900 font-extrabold text-2xl w-12 h-12 flex items-center justify-center rounded-lg shadow-md uppercase select-none';
+                tile.textContent = letter;
+                tile.draggable = true;
+                letterBankContainer.appendChild(tile);
+            });
+
+            // Xây dựng Ô thả
+            const dropZonesContainer = $('#drop-zones-container');
+            dropZonesContainer.innerHTML = ''; // Xóa ô thả cũ
+
+            for (let i = 0; i < currentWord.length; i++) {
+                const zone = document.createElement('div');
+                zone.id = `slot-${i}`;
+                zone.dataset.index = i;
+                zone.className = 'drop-zone bg-gray-200 border-2 border-dashed border-gray-400 w-16 h-16 flex items-center justify-center rounded-lg text-2xl font-bold text-gray-700 uppercase select-none';
+                zone.draggable = false;
+                dropZonesContainer.appendChild(zone);
+            }
+            
+            // Gắn lại sự kiện kéo thả cho các phần tử mới
+            attachDragListeners();
+        }
+
+        // Kiểm tra Từ
+        function checkWord() {
+            const currentWord = VOCABULARY_LIST[currentWordIndex].word;
+            const guessedWord = currentGuess.join('');
+            
+            const filledCount = currentGuess.filter(l => l !== null).length;
+            
+            if (filledCount !== currentWord.length) {
+                showModal('❓', 'Chưa hoàn thành', `Bạn cần sắp xếp đủ ${currentWord.length} chữ cái.`);
+                return;
+            }
+
+            if (guessedWord === currentWord) {
+                handleCorrect();
+            } else {
+                handleIncorrect();
+            }
+        }
+
+        // Xử lý khi đúng
+        function handleCorrect() {
+            const word = VOCABULARY_LIST[currentWordIndex].word;
+            
+            // Hiệu ứng và thông báo
+            $$('.drop-zone').forEach(el => {
+                el.classList.remove('bg-white', 'shadow-md', 'bg-gray-200', 'border-dashed', 'border-gray-400');
+                el.classList.add('correct');
+            });
+            
+            $('#status-message').textContent = `✅ Chính xác! (${word})`;
+            $('#status-message').className = 'h-8 text-xl font-bold mt-2 text-green-700';
+            
+            // Tắt tương tác trong thời gian chuyển tiếp
+            setInteractivity(false);
+
+            // Chuẩn bị cho từ tiếp theo
+            currentWordIndex++;
+            
+            // Hiển thị modal (sử dụng modal cho phản hồi tốt hơn)
+            if (currentWordIndex < VOCABULARY_LIST.length) {
+                showModal('🥳', 'Chính xác!', `Tuyệt vời! Từ tiếp theo sẽ được tải.`, true);
+            } else {
+                finishGame(); // Kết thúc nếu là từ cuối
+            }
+        }
+
+        // Xử lý khi sai
+        function handleIncorrect() {
+            $('#status-message').textContent = '❌ Sai rồi. Thử sắp xếp lại nhé!';
+            $('#status-message').className = 'h-8 text-xl font-bold mt-2 text-red-600';
+
+            // Hiệu ứng rung
+            $$('.drop-zone').forEach(el => {
+                el.classList.add('incorrect');
+                setTimeout(() => {
+                    el.classList.remove('incorrect');
+                }, 1000);
+            });
+        }
+        
+        /** Kiểm soát tương tác */
+        function setInteractivity(isEnabled) {
+            $('#check-button').disabled = !isEnabled;
+            $('#reset-button').disabled = !isEnabled;
+            $('#speak-button').disabled = !isEnabled;
+            
+            $$('.letter-tile').forEach(tile => {
+                tile.draggable = isEnabled;
+                tile.style.cursor = isEnabled ? 'grab' : 'not-allowed';
+            });
+        }
+
+        // Cập nhật trạng thái nút Check Word
+        function updateCheckButtonStatus() {
+            const currentWordLength = VOCABULARY_LIST[currentWordIndex]?.word.length || 0;
+            const filledCount = currentGuess.filter(l => l !== null).length;
+            const isReady = filledCount === currentWordLength;
+            
+            const checkButton = $('#check-button');
+            checkButton.disabled = !isReady;
+            checkButton.classList.toggle('bg-green-600', isReady);
+            checkButton.classList.toggle('hover:bg-green-700', isReady);
+            checkButton.classList.toggle('bg-gray-400', !isReady);
+            checkButton.classList.toggle('hover:bg-gray-400', !isReady);
+            checkButton.classList.toggle('transform', isReady);
+            checkButton.classList.toggle('hover:scale-105', isReady);
+        }
+
+        // Hiển thị Modal
+        function showModal(icon, title, message, isSuccess = false) {
+            $('#modal-icon').textContent = icon;
+            $('#modal-title').textContent = title;
+            $('#modal-message').textContent = message;
+            
+            const closeButton = $('#modal-close-button');
+            closeButton.textContent = isSuccess ? "Tiếp tục" : "Đã hiểu";
+
+            $('#result-modal').classList.remove('hidden');
+        }
+        
+        // Đóng Modal
+        function handleModalClose() {
+            $('#result-modal').classList.add('hidden');
+            
+            // Nếu là modal thành công, tải từ tiếp theo
+            if ($('#modal-title').textContent === 'Chính xác!' && currentWordIndex < VOCABULARY_LIST.length) {
+                setInteractivity(true);
+                loadWord(currentWordIndex);
+            }
+        }
+
+        // Kết thúc Game
+        function finishGame() {
+            stopTimer();
+            const finalTime = $('#timer').textContent;
+            
+            // Ẩn khu vực chơi và hiển thị thông báo cuối cùng
+            $('#drop-zones-container').innerHTML = '';
+            $('#letter-bank').innerHTML = '';
+            $('#action-area').innerHTML = '';
+            
+            showModal('🎉', 'Hoàn thành!', `Chúc mừng! Bạn đã hoàn thành tất cả ${VOCABULARY_LIST.length} từ trong thời gian: ${finalTime}.`, false);
+            $('#modal-close-button').textContent = "Chơi lại";
+            $('#modal-close-button').onclick = () => window.location.reload(); // Tải lại trang để chơi lại
+            
+            $('#progress').textContent = 'HOÀN THÀNH!';
+            $('#current-icon').textContent = '🏆';
+        }
+
+        // Khởi động khi tải trang
+        window.onload = initGame;
+    </script>
+
+
+</body></html>
